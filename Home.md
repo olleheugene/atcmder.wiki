@@ -22,7 +22,7 @@ Additional features?
 
 Yes! ATCMDer has various features to communicate over the Serial interface.
 
-- 🌈 [Rich ANSI Color Support](url) – Clear, vivid terminal output
+- 🌈 [Rich ANSI Color Support](![](https://github.com/olleheugene/atcmder/blob/main/wiki/atcmder_main.png)) – Clear, vivid terminal output
 - 🕘 Command History – Easily reuse previously entered commands. It can be used next time execution as well
 - 📋 Predefined Command Lists – Load and manage custom command sets with ease and Supports up to 10 pre-configured command sets
 - 🔄 ASCII / HEX Mode – Switch between ASCII and HEX, and transmit with ease
