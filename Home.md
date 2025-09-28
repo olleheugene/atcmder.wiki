@@ -23,8 +23,8 @@ Additional features?
 Yes! ATCMDer has various features to communicate over the Serial interface.
 
 - 🌈 [Rich ANSI Color Support](https://github.com/olleheugene/atcmder/wiki/ansi_terminal) – Clear, vivid terminal output
-- 🕘 Command History – Easily reuse previously entered commands. It can be used next time execution as well
-- 📋 Predefined Command Lists – Load and manage custom command sets with ease and Supports up to 10 pre-configured command sets
+- 🕘 [Command History](https://github.com/olleheugene/atcmder/wiki/command-history) – Easily reuse previously entered commands. It can be used next time execution as well
+- 📋 [Predefined Command Lists](https://github.com/olleheugene/atcmder/wiki/Pre%E2%80%90defined-command-lists) – Load and manage custom command sets with ease and Supports up to 10 pre-configured command sets
 - 🔄 ASCII / HEX Mode – Switch between ASCII and HEX, and transmit with ease
 - 📄 Sequential Command Execution – Automate multi-step test
 - 🔌 Auto Reconnect – Instantly reconnects to your last-used serial port
